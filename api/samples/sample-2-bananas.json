@@ -1,0 +1,120 @@
+{
+ "submitted_text": "Bananas are berries.",
+ "claims": [
+  {
+   "id": "C2",
+   "text": "Bananas are berries."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E6",
+   "claim_id": "C2",
+   "title": "Cavendish banana - Musa acuminata 'Dwarf Cavendish' | Plants | Kew",
+   "url": "https://kew.org/plants/cavendish-banana",
+   "quote": "Banana fruits are classified as berries; true berries are fleshy fruits that come from a single flower with one ovary and typically have several seeds.",
+   "context": "Banana fruits are classified as berries; true berries are fleshy fruits that come from a single flower with one ovary and typically have several seeds.",
+   "strength": "strong",
+   "strength_reason": "Kew Gardens is a reputable scientific institution with expert botanical information"
+  },
+  {
+   "id": "E7",
+   "claim_id": "C2",
+   "title": "Fact Check: Are Bananas a Type of Berry? - Newsweek",
+   "url": "http://www.newsweek.com/are-bananas-type-berry-fact-check-why-considered-1621006",
+   "quote": "Bananas are a type of berry, as per the botanical definition.",
+   "context": "Bananas are a type of berry, as per the botanical definition.",
+   "strength": "medium",
+   "strength_reason": "Newsweek is an established mainstream news outlet"
+  },
+  {
+   "id": "E8",
+   "claim_id": "C2",
+   "title": "Fact Check: Are Bananas a Type of Berry? - Newsweek",
+   "url": "http://www.newsweek.com/are-bananas-type-berry-fact-check-why-considered-1621006",
+   "quote": "According to an article published by Canada's McGill University, bananas are indeed berries from a scientific, botanical point of view.",
+   "context": "According to an article published by Canada's McGill University, bananas are indeed berries from a scientific, botanical point of view.",
+   "strength": "medium",
+   "strength_reason": "Newsweek is an established mainstream news outlet"
+  },
+  {
+   "id": "E9",
+   "claim_id": "C2",
+   "title": "The Berry Confusion: Bananas Are Technically Berries and Strawberries Aren't",
+   "url": "https://veluzian.com/the-berry-confusion",
+   "quote": "1. Bananas are berries. In botanical terms, a berry is a fruit produced from the ovary of a single flower with seeds embedded in the flesh. Bananas fit this definition. They develop from a flower with a single ovary and have their seeds encased in the flesh. Thus, scientifically speaking, bananas are classified as berries.((",
+   "context": "1. Bananas are berries. In botanical terms, a berry is a fruit produced from the ovary of a single flower with seeds embedded in the flesh. Bananas fit this definition. They develop from a flower with a single ovary and have their seeds encased in the flesh. Thus, scientifically speaking, bananas are classified as berries.((",
+   "strength": "weak",
+   "strength_reason": "Veluzian.com appears to be a personal blog with no recognized authority"
+  },
+  {
+   "id": "E10",
+   "claim_id": "C2",
+   "title": "Are Bananas Berries? — Myth vs Fact",
+   "url": "https://bingweeklyquiz.net/trivia-explained/are-bananas-berries-myth-vs-fact",
+   "quote": "Peeling back the layers—literally—gives better insight. Bananas have three distinct parts: the skin, the flesh, and the tiny seeds inside (though commercial bananas rarely develop mature seeds due to cultivation). This tripartite structure fits the botanical berry definition exactly.",
+   "context": "Peeling back the layers—literally—gives better insight. Bananas have three distinct parts: the skin, the flesh, and the tiny seeds inside (though commercial bananas rarely develop mature seeds due to cultivation). This tripartite structure fits the botanical berry definition exactly.",
+   "strength": "weak",
+   "strength_reason": "Bingweeklyquiz.net is a trivia/quiz site lacking scholarly credibility"
+  },
+  {
+   "id": "E11",
+   "claim_id": "C2",
+   "title": "Why are bananas classified as berries while strawberries are not? | Britannica",
+   "url": "https://www.britannica.com/science/Why-are-bananas-classified-as-berries-while-strawberries-are-not",
+   "quote": "Bananas are true berries: A berry is defined as a simple, fleshy fruit derived from a single ovary of an individual flower. Because a banana develops from a single ovary and its pericarp (the fruit wall) becomes fleshy, it meets the botanical criteria for a berry.21",
+   "context": "Bananas are true berries: A berry is defined as a simple, fleshy fruit derived from a single ovary of an individual flower. Because a banana develops from a single ovary and its pericarp (the fruit wall) becomes fleshy, it meets the botanical criteria for a berry.21",
+   "strength": "strong",
+   "strength_reason": "Britannica is a well‑established reference work"
+  }
+ ],
+ "arguments": [
+  {
+   "claim_id": "C2",
+   "side": "defender",
+   "text": "Bananas meet the botanical definition of a berry, developing from a single ovary of an individual flower.",
+   "quoted": "Bananas are true berries: A berry is defined as a simple, fleshy fruit derived from a single ovary of an individual flower.",
+   "cites": [
+    "E11"
+   ]
+  },
+  {
+   "claim_id": "C2",
+   "side": "defender",
+   "text": "Bananas are classified as berries because true berries are fleshy fruits that come from a single flower with one ovary.",
+   "quoted": "Banana fruits are classified as berries; true berries are fleshy fruits that come from a single flower with one ovary and typically have several seeds.",
+   "cites": [
+    "E6"
+   ]
+  },
+  {
+   "claim_id": "C2",
+   "side": "defender",
+   "text": "Bananas are a type of berry, as per the botanical definition.",
+   "quoted": "Bananas are a type of berry, as per the botanical definition.",
+   "cites": [
+    "E7"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "claim_id": "C2",
+   "verdict": "true",
+   "reason": "The claim is true. The botanical definition of a berry is a simple, fleshy fruit derived from a single ovary; bananas meet this definition. Multiple reputable sources, including Kew Gardens and Britannica, confirm bananas are berries.",
+   "cites": [
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11"
+   ],
+   "missing": null
+  }
+ ],
+ "rounds": {
+  "C2": 1
+ },
+ "checked_on": "2026-12-22"
+}

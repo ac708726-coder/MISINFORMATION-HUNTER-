@@ -1,0 +1,114 @@
+{
+ "submitted_text": "The Great Wall of China is visible from the Moon.",
+ "claims": [
+  {
+   "id": "C5",
+   "text": "The Great Wall of China is visible from the Moon."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E18",
+   "claim_id": "C5",
+   "title": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+   "url": "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+   "quote": "We also have direct human reports to back this up. Apollo astronauts who viewed Earth from the Moon consistently reported seeing a sphere of clouds, oceans, deserts, and continents, but no discrete human-built structures. Apollo 12 Lunar Module Pilot Alan Bean stated plainly that no man-made object is visible at that scale. Yang Liwei, China’s first astronaut, explicitly said he did not see the Great Wall during his 14 orbits of Earth in 2003.",
+   "context": "We also have direct human reports to back this up. Apollo astronauts who viewed Earth from the Moon consistently reported seeing a sphere of clouds, oceans, deserts, and continents, but no discrete human-built structures. Apollo 12 Lunar Module Pilot Alan Bean stated plainly that no man-made object is visible at that scale. Yang Liwei, China’s first astronaut, explicitly said he did not see the Great Wall during his 14 orbits of Earth in 2003.",
+   "strength": "weak",
+   "strength_reason": "Factfizz.com is a private fact‑checking blog, not a recognized authority."
+  },
+  {
+   "id": "E19",
+   "claim_id": "C5",
+   "title": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+   "url": "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+   "quote": "In short, the century-old claim that the Great Wall is visible from the Moon is false, conclusively refuted by physics and astronaut testimony, including Apollo-era observations. The more nuanced statement is that parts of the Great Wall can be seen from low Earth orbit, but only with magnification and under favorable conditions, and even then the sighting is difficult and not reliably discernible to the naked eye.",
+   "context": "In short, the century-old claim that the Great Wall is visible from the Moon is false, conclusively refuted by physics and astronaut testimony, including Apollo-era observations. The more nuanced statement is that parts of the Great Wall can be seen from low Earth orbit, but only with magnification and under favorable conditions, and even then the sighting is difficult and not reliably discernible to the naked eye.",
+   "strength": "weak",
+   "strength_reason": "Factfizz.com is a private fact‑checking blog, not a recognized authority."
+  },
+  {
+   "id": "E20",
+   "claim_id": "C5",
+   "title": "FALSE: The Great Wall of China is visible from the Moon with the naked eye. | FactPage",
+   "url": "https://factpage.ai/v/the-great-wall-of-china-1pt6l",
+   "quote": "\"The Great Wall of China is visible from the Moon with the naked eye.\" The claim conflicts with basic visual resolution and with NASA’s public explanations. The Great Wall is very long, but it is far too narrow and low-contrast to be seen from the Moon by the naked eye. FactPage marked it FALSE with distortion risk 95%. Source trail: factpage.ai/v/the-great-wall-of-china-1pt6l",
+   "context": "\"The Great Wall of China is visible from the Moon with the naked eye.\" The claim conflicts with basic visual resolution and with NASA’s public explanations. The Great Wall is very long, but it is far too narrow and low-contrast to be seen from the Moon by the naked eye. FactPage marked it FALSE with distortion risk 95%. Source trail: factpage.ai/v/the-great-wall-of-china-1pt6l",
+   "strength": "weak",
+   "strength_reason": "FactPage.ai is a niche AI‑driven fact‑check site, not an established organization."
+  },
+  {
+   "id": "E21",
+   "claim_id": "C5",
+   "title": "Great Wall of China",
+   "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/g/Great_Wall_of_China.htm",
+   "quote": "In fact, the Great Wall is only a few meters wide - similar in size to highways and airport runways - and is about the same colour as the soil surrounding it. It cannot be seen by the unaided eye from the distance of the moon, much less from Mars.",
+   "context": "In fact, the Great Wall is only a few meters wide - similar in size to highways and airport runways - and is about the same colour as the soil surrounding it. It cannot be seen by the unaided eye from the distance of the moon, much less from Mars.",
+   "strength": "weak",
+   "strength_reason": "dlab.epfl.ch is a university sub‑domain likely a lab wiki, not a peer‑reviewed source."
+  },
+  {
+   "id": "E22",
+   "claim_id": "C5",
+   "title": "Great Wall of China",
+   "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/g/Great_Wall_of_China.htm",
+   "quote": "If the Great Wall were visible from the moon, it would be easy to see from near-Earth orbit, but from near-Earth orbit it is barely visible, and only under nearly perfect conditions; it is no more conspicuous than many other manmade objects.",
+   "context": "If the Great Wall were visible from the moon, it would be easy to see from near-Earth orbit, but from near-Earth orbit it is barely visible, and only under nearly perfect conditions; it is no more conspicuous than many other manmade objects.",
+   "strength": "weak",
+   "strength_reason": "dlab.epfl.ch is a university sub‑domain likely a lab wiki, not a peer‑reviewed source."
+  },
+  {
+   "id": "E23",
+   "claim_id": "C5",
+   "title": "The Great Wall of China is not actually visible from space with the naked eye — astronauts from Apollo to the ISS have c",
+   "url": "https://spacedaily.com/d-the-great-wall-of-china-is-not-actually-visible-from-space-with-the-naked-eye-astronauts-from-apollo-to-the-iss-have-confirmed-it-and-the-popular-myth-that-it-is-predates-space-tra",
+   "quote": "The result has produced a small but durable embarrassment for the popular fact that “the Great Wall of China is the only human-made object visible from space.” The claim is one of the most widely-repeated pieces of geographical trivia in modern circulation, taught in textbooks, repeated in documentaries, and frequently invoked in casual conversation. It is wrong on at least three counts. The wall is not visible.",
+   "context": "The result has produced a small but durable embarrassment for the popular fact that “the Great Wall of China is the only human-made object visible from space.” The claim is one of the most widely-repeated pieces of geographical trivia in modern circulation, taught in textbooks, repeated in documentaries, and frequently invoked in casual conversation. It is wrong on at least three counts. The wall is not visible.",
+   "strength": "weak",
+   "strength_reason": "SpaceDaily.com is a small niche news site, not a major news organization."
+  },
+  {
+   "id": "E24",
+   "claim_id": "C5",
+   "title": "The Great Wall of China is not actually visible from space with the naked eye — astronauts from Apollo to the ISS have c",
+   "url": "https://spacedaily.com/d-the-great-wall-of-china-is-not-actually-visible-from-space-with-the-naked-eye-astronauts-from-apollo-to-the-iss-have-confirmed-it-and-the-popular-myth-that-it-is-predates-space-tra",
+   "quote": "The Apollo astronauts addressed an even stronger version of the claim. The original popular framing held that the Great Wall was visible from the Moon, a claim several Apollo crews had the opportunity to test directly. Alan Bean of Apollo 12 famously said: “The only thing you can see from the Moon is a beautiful sphere, mostly white, some blue and patches of yellow, and every once in a while some green vegetation.",
+   "context": "The Apollo astronauts addressed an even stronger version of the claim. The original popular framing held that the Great Wall was visible from the Moon, a claim several Apollo crews had the opportunity to test directly. Alan Bean of Apollo 12 famously said: “The only thing you can see from the Moon is a beautiful sphere, mostly white, some blue and patches of yellow, and every once in a while some green vegetation.",
+   "strength": "weak",
+   "strength_reason": "SpaceDaily.com is a small niche news site, not a major news organization."
+  },
+  {
+   "id": "E25",
+   "claim_id": "C5",
+   "title": "Is the Great Wall of China visible from the moon?",
+   "url": "https://www.quora.com/Is-the-Great-Wall-of-China-visible-from-the-moon",
+   "quote": "Short answer: No. The Great Wall of China is not visible from the Moon with the unaided human eye.",
+   "context": "Short answer: No. The Great Wall of China is not visible from the Moon with the unaided human eye.",
+   "strength": "weak",
+   "strength_reason": "Anyone can post on this site."
+  }
+ ],
+ "arguments": [],
+ "rulings": [
+  {
+   "claim_id": "C5",
+   "verdict": "not enough evidence",
+   "reason": "The sources found so far are too weak to support a verdict. They suggest the claim is false.",
+   "cites": [
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25"
+   ],
+   "missing": "The Great Wall of China is visible from the Moon. official source"
+  }
+ ],
+ "rounds": {
+  "C5": 1
+ },
+ "checked_on": "2026-12-22"
+}

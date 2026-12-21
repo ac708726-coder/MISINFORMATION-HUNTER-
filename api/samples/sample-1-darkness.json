@@ -1,0 +1,107 @@
+{
+ "submitted_text": "Earth will have 3 days of total darkness next month.",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Earth will have 3 days of total darkness next month."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "claim_id": "C1",
+   "title": "MODIS Web",
+   "url": "https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2024-04-11",
+   "quote": "On April 8, 2024, millions of North Americans saw day turn temporarily to night as the Moon passed between the Sun and Earth to create a total solar eclipse.",
+   "context": "On April 8, 2024, millions of North Americans saw day turn temporarily to night as the Moon passed between the Sun and Earth to create a total solar eclipse.",
+   "strength": "strong",
+   "strength_reason": "Official NASA website, a government scientific agency"
+  },
+  {
+   "id": "E2",
+   "claim_id": "C1",
+   "title": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+   "url": "https://www.rappler.com/newsbreak/fact-check/three-days-global-darkness-april-8-solar-eclipse-hoax-pagasa",
+   "quote": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+   "context": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+   "strength": "medium",
+   "strength_reason": "Established news organization"
+  },
+  {
+   "id": "E3",
+   "claim_id": "C1",
+   "title": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+   "url": "https://www.rappler.com/newsbreak/fact-check/three-days-global-darkness-april-8-solar-eclipse-hoax-pagasa",
+   "quote": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by the Philippine Atmospheric, Geophysical, and Astronomical Services Administration (PAGASA).",
+   "context": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by the Philippine Atmospheric, Geophysical, and Astronomical Services Administration (PAGASA).",
+   "strength": "medium",
+   "strength_reason": "Established news organization"
+  },
+  {
+   "id": "E4",
+   "claim_id": "C1",
+   "title": "VERA FILES FACT CHECK: The world will NOT be dark for 3 straight days - VERA Files",
+   "url": "https://verafiles.org/articles/vera-files-fact-check-the-world-will-not-be-dark-for-3-straight-days",
+   "quote": "A Facebook (FB) Reel claimed that the earth will be covered in darkness for three days starting April 8. This is false.",
+   "context": "A Facebook (FB) Reel claimed that the earth will be covered in darkness for three days starting April 8. This is false.",
+   "strength": "strong",
+   "strength_reason": "Recognized fact‑checking organization"
+  },
+  {
+   "id": "E5",
+   "claim_id": "C1",
+   "title": "VERA FILES FACT CHECK: The world will NOT be dark for 3 straight days - VERA Files",
+   "url": "https://verafiles.org/articles/vera-files-fact-check-the-world-will-not-be-dark-for-3-straight-days",
+   "quote": "Total solar eclipse means that the moon completely blocks the Sun’s light for a few minutes. This occurs when the moon passes between the sun and the earth, casting a shadow along a path, according to NASA’s Space Place.",
+   "context": "Total solar eclipse means that the moon completely blocks the Sun’s light for a few minutes. This occurs when the moon passes between the sun and the earth, casting a shadow along a path, according to NASA’s Space Place.",
+   "strength": "strong",
+   "strength_reason": "Recognized fact‑checking organization"
+  }
+ ],
+ "arguments": [
+  {
+   "claim_id": "C1",
+   "side": "prosecutor",
+   "text": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by PAGASA.",
+   "quoted": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by the Philippine Atmospheric, Geophysical, and Astronomical Services Administration (PAGASA).",
+   "cites": [
+    "E3"
+   ]
+  },
+  {
+   "claim_id": "C1",
+   "side": "prosecutor",
+   "text": "The April 8 eclipse caused only a brief, minutes‑long darkness, not days.",
+   "quoted": "millions of North Americans saw day turn temporarily to night",
+   "cites": [
+    "E1"
+   ]
+  },
+  {
+   "claim_id": "C1",
+   "side": "prosecutor",
+   "text": "A total solar eclipse blocks sunlight for only a few minutes, not three days.",
+   "quoted": "Total solar eclipse means that the moon completely blocks the Sun’s light for a few minutes.",
+   "cites": [
+    "E5"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "claim_id": "C1",
+   "verdict": "false",
+   "reason": "The claim that Earth will experience three days of total darkness next month is contradicted by reliable sources that state the April 8, 2024 solar eclipse will cause only a brief, minutes‑long darkness. No evidence supports a sustained three‑day darkness, and all cited sources confirm the opposite.",
+   "cites": [
+    "E1",
+    "E3",
+    "E5"
+   ],
+   "missing": null
+  }
+ ],
+ "rounds": {
+  "C1": 1
+ },
+ "checked_on": "2026-12-22"
+}
