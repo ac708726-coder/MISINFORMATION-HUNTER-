@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f6f6f2;
+  --color-ink: #121314;
+  --color-soft: #55585a;
+  --color-rule: #cfcfc8;
+  --color-accent: #0a49c2;
+  --font-serif: var(--font-headline), var(--font-devanagari), Georgia, serif;
+  --font-sans: var(--font-text), var(--font-devanagari), Arial, sans-serif;
+  --ease-swing: cubic-bezier(0.3, 1.7, 0.45, 1);
+}
+
+@layer base {
+  html { background: var(--color-paper); color: var(--color-ink); scroll-padding-top: 1.5rem; }
+  body { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.5; overflow-x: clip; }
+  h1, h2, h3, h4 { font-family: var(--font-serif); }
+  a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+  :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+  .flood :focus-visible, .on-ink :focus-visible { outline-color: currentColor; }
+  ::selection { background: var(--color-ink); color: var(--color-paper); }
+  button, summary { cursor: pointer; }
+}
+
+@utility wrap { width: 100%; max-width: 92rem; margin-inline: auto; padding-inline: clamp(1.25rem, 3.5vw, 3.5rem); }
+@utility press {
+  font-family: var(--font-serif); font-weight: 850; font-stretch: 50%; line-height: 0.92; letter-spacing: -0.02em; overflow-wrap: anywhere;
+  &:lang(hi) { line-height: 1.25; letter-spacing: 0; }
+}
+
+/* Verdict colours: --v fills, --on is text on that fill, --mark is drawn on paper. */
+.v-false { --v: #c4210f; --on: #fff; --mark: #c4210f; }
+.v-true { --v: #0c6b3d; --on: #fff; --mark: #0c6b3d; }
+.v-misleading { --v: #f5b417; --on: #121314; --mark: #a86800; }
+.v-unsure { --v: #b9c1c5; --on: #121314; --mark: #5a6369; }
+.v-none { --v: #121314; --on: #f6f6f2; --mark: #f6f6f2; }
+.flood { background: var(--v); color: var(--on); --mark: var(--on); }
+
+/* A headline sized so that it fills the page, whatever its length. */
+.poster { container-type: inline-size; }
+.poster > * { font-size: clamp(2.25rem, min(var(--tall) * 1cqi, 34svh), 20rem); }
+@media (min-width: 48rem) { .poster > * { font-size: clamp(2.75rem, min(var(--wide) * 1cqi, 21svh), 20rem); } }
+
+/* Pencil marks. The plain line shows until the drawn one is ready. */
+.marked { position: relative; display: block; }
+.marked svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.plain-mark { text-decoration: underline 0.06em var(--mark); text-underline-offset: 0.12em; }
+.v-false .plain-mark { text-decoration-line: line-through; }
+
+/* The lens: paper on top, what we found underneath. */
+.lens { display: grid; position: relative; isolation: isolate; overflow: clip; }
+.lens > .layer { grid-area: 1 / 1; min-width: 0; }
+.lens-ring { position: absolute; left: 0; top: 0; z-index: 3; border-radius: 50%; border: 5px solid var(--color-ink); box-shadow: 0 0 0 2px var(--color-paper), 0 18px 40px -12px rgb(0 0 0 / 0.45); pointer-events: none; }
+
+/* Words that are there but still covered. */
+.covered { color: transparent; background: var(--color-ink); box-decoration-break: clone; -webkit-box-decoration-break: clone; user-select: none; }
+
+.scale-beam, .scale-block { transition: transform 0.9s var(--ease-swing), opacity 0.3s; }
+.scale-block:hover { transform: translateY(-6px); }
+
+/* A past check floods with its verdict from the point you enter it. */
+.row-flood { clip-path: circle(0 at var(--x, 80%) var(--y, 50%)); transition: clip-path 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.row:hover .row-flood, .row:focus-within .row-flood { clip-path: circle(150% at var(--x, 80%) var(--y, 50%)); }
+
+.claim-field { field-sizing: content; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .draw path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 420ms ease-out forwards; animation-delay: calc(500ms + var(--n) * 240ms); }
+  .lands { animation: land 0.65s var(--ease-swing) backwards; animation-delay: calc(var(--n, 0) * 110ms); }
+  .working { animation: working 1.1s ease-in-out infinite alternate; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes land { from { opacity: 0; transform: translateY(-3.5rem) rotate(-2.5deg); } }
+  @keyframes working { to { transform: scaleX(1); } from { transform: scaleX(0.12); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scale-beam, .scale-block, .row-flood { transition: none; }
+}
