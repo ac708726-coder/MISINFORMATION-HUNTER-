@@ -1,0 +1,106 @@
+{
+ "Earth will have 3 days of total darkness next month.": [
+  {
+   "side": "prosecutor",
+   "text": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by PAGASA.",
+   "quoted": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by the Philippine Atmospheric, Geophysical, and Astronomical Services Administration (PAGASA).",
+   "cites": [
+    "E3"
+   ]
+  },
+  {
+   "side": "prosecutor",
+   "text": "The April 8 eclipse caused only a brief, minutes‑long darkness, not days.",
+   "quoted": "millions of North Americans saw day turn temporarily to night",
+   "cites": [
+    "E1"
+   ]
+  },
+  {
+   "side": "prosecutor",
+   "text": "A total solar eclipse blocks sunlight for only a few minutes, not three days.",
+   "quoted": "Total solar eclipse means that the moon completely blocks the Sun’s light for a few minutes.",
+   "cites": [
+    "E5"
+   ]
+  }
+ ],
+ "Bananas are berries.": [
+  {
+   "side": "defender",
+   "text": "Bananas meet the botanical definition of a berry, developing from a single ovary of an individual flower.",
+   "quoted": "Bananas are true berries: A berry is defined as a simple, fleshy fruit derived from a single ovary of an individual flower.",
+   "cites": [
+    "E11"
+   ]
+  },
+  {
+   "side": "defender",
+   "text": "Bananas are classified as berries because true berries are fleshy fruits that come from a single flower with one ovary.",
+   "quoted": "Banana fruits are classified as berries; true berries are fleshy fruits that come from a single flower with one ovary and typically have several seeds.",
+   "cites": [
+    "E6"
+   ]
+  },
+  {
+   "side": "defender",
+   "text": "Bananas are a type of berry, as per the botanical definition.",
+   "quoted": "Bananas are a type of berry, as per the botanical definition.",
+   "cites": [
+    "E7"
+   ]
+  }
+ ],
+ "गर्म पानी पीने से गले में मौजूद वायरस मर जाते हैं।": [
+  {
+   "side": "prosecutor",
+   "text": "Warm water does not eliminate the virus in the throat.",
+   "quoted": "Gargling warm salty water, taking vitamins or heating your nasal passages won’t eliminate the virus",
+   "cites": [
+    "E12"
+   ]
+  },
+  {
+   "side": "prosecutor",
+   "text": "Drinking water, warm or otherwise, has not been shown to work against the coronavirus.",
+   "quoted": "Neither drinking a lot of water, nor gargling with warm water and salt or vinegar, has been identified as working against the coronavirus.",
+   "cites": [
+    "E16"
+   ]
+  },
+  {
+   "side": "prosecutor",
+   "text": "Claims that gargling warm salt water can prevent coronavirus are false.",
+   "quoted": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake",
+   "cites": [
+    "E13"
+   ]
+  }
+ ],
+ "The new bus lanes in Port Ellery cut travel times.": [
+  {
+   "side": "defender",
+   "text": "The new bus lanes reduced average bus travel time from 31 to 26 minutes.",
+   "quoted": "Average bus journeys on the four routes with new lanes fell from 31 to 26 minutes",
+   "cites": [
+    "E1"
+   ]
+  },
+  {
+   "side": "prosecutor",
+   "text": "The lanes did not reduce overall travel time, as total travel time across all road users did not change.",
+   "quoted": "total travel time across all road users did not change.",
+   "cites": [
+    "E2"
+   ]
+  },
+  {
+   "side": "prosecutor",
+   "text": "Car trips actually became about four minutes longer, offsetting any bus speed gains.",
+   "quoted": "Car journeys on the same roads took 4 minutes longer on average after the lanes opened",
+   "cites": [
+    "E2"
+   ]
+  }
+ ]
+}
