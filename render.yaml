@@ -1,0 +1,31 @@
+# The checking service on Render's free plan. Render asks for the values marked "sync: false".
+services:
+  - type: web
+    name: misinformation-hunter-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-deploy.txt
+    # One worker only: running checks are kept in its memory.
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT --workers 1 --no-server-header --no-access-log
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.16
+      - key: PUBLIC_SITE
+        value: "1"
+      - key: SITE_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: JUDGE_PROVIDER
+        value: groq
+      - key: JUDGE_MODEL
+        value: openai/gpt-oss-120b
+      - key: READER_PROVIDER
+        value: groq
+      - key: READER_MODEL
+        value: openai/gpt-oss-20b
