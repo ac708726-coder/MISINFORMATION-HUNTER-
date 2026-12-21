@@ -1,0 +1,284 @@
+[
+ {
+  "claim": {
+   "id": "C1",
+   "text": "Earth will have 3 days of total darkness next month."
+  },
+  "evidence": [
+   {
+    "id": "E1",
+    "claim_id": "C1",
+    "title": "MODIS Web",
+    "url": "https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2024-04-11",
+    "quote": "On April 8, 2024, millions of North Americans saw day turn temporarily to night as the Moon passed between the Sun and Earth to create a total solar eclipse.",
+    "context": "On April 8, 2024, millions of North Americans saw day turn temporarily to night as the Moon passed between the Sun and Earth to create a total solar eclipse.",
+    "strength": "strong",
+    "strength_reason": "Official NASA website, a government scientific agency"
+   },
+   {
+    "id": "E2",
+    "claim_id": "C1",
+    "title": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+    "url": "https://www.rappler.com/newsbreak/fact-check/three-days-global-darkness-april-8-solar-eclipse-hoax-pagasa",
+    "quote": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+    "context": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+    "strength": "medium",
+    "strength_reason": "Established news organization"
+   },
+   {
+    "id": "E3",
+    "claim_id": "C1",
+    "title": "FACT CHECK: 3 days of global darkness due to April 8 solar eclipse a hoax – PAGASA",
+    "url": "https://www.rappler.com/newsbreak/fact-check/three-days-global-darkness-april-8-solar-eclipse-hoax-pagasa",
+    "quote": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by the Philippine Atmospheric, Geophysical, and Astronomical Services Administration (PAGASA).",
+    "context": "Earth will not experience three days of darkness starting April 8, 2024, as confirmed by the Philippine Atmospheric, Geophysical, and Astronomical Services Administration (PAGASA).",
+    "strength": "medium",
+    "strength_reason": "Established news organization"
+   },
+   {
+    "id": "E4",
+    "claim_id": "C1",
+    "title": "VERA FILES FACT CHECK: The world will NOT be dark for 3 straight days - VERA Files",
+    "url": "https://verafiles.org/articles/vera-files-fact-check-the-world-will-not-be-dark-for-3-straight-days",
+    "quote": "A Facebook (FB) Reel claimed that the earth will be covered in darkness for three days starting April 8. This is false.",
+    "context": "A Facebook (FB) Reel claimed that the earth will be covered in darkness for three days starting April 8. This is false.",
+    "strength": "strong",
+    "strength_reason": "Recognized fact‑checking organization"
+   },
+   {
+    "id": "E5",
+    "claim_id": "C1",
+    "title": "VERA FILES FACT CHECK: The world will NOT be dark for 3 straight days - VERA Files",
+    "url": "https://verafiles.org/articles/vera-files-fact-check-the-world-will-not-be-dark-for-3-straight-days",
+    "quote": "Total solar eclipse means that the moon completely blocks the Sun’s light for a few minutes. This occurs when the moon passes between the sun and the earth, casting a shadow along a path, according to NASA’s Space Place.",
+    "context": "Total solar eclipse means that the moon completely blocks the Sun’s light for a few minutes. This occurs when the moon passes between the sun and the earth, casting a shadow along a path, according to NASA’s Space Place.",
+    "strength": "strong",
+    "strength_reason": "Recognized fact‑checking organization"
+   }
+  ]
+ },
+ {
+  "claim": {
+   "id": "C2",
+   "text": "Bananas are berries."
+  },
+  "evidence": [
+   {
+    "id": "E6",
+    "claim_id": "C2",
+    "title": "Cavendish banana - Musa acuminata 'Dwarf Cavendish' | Plants | Kew",
+    "url": "https://kew.org/plants/cavendish-banana",
+    "quote": "Banana fruits are classified as berries; true berries are fleshy fruits that come from a single flower with one ovary and typically have several seeds.",
+    "context": "Banana fruits are classified as berries; true berries are fleshy fruits that come from a single flower with one ovary and typically have several seeds.",
+    "strength": "strong",
+    "strength_reason": "Kew Gardens is a reputable scientific institution with expert botanical information"
+   },
+   {
+    "id": "E7",
+    "claim_id": "C2",
+    "title": "Fact Check: Are Bananas a Type of Berry? - Newsweek",
+    "url": "http://www.newsweek.com/are-bananas-type-berry-fact-check-why-considered-1621006",
+    "quote": "Bananas are a type of berry, as per the botanical definition.",
+    "context": "Bananas are a type of berry, as per the botanical definition.",
+    "strength": "medium",
+    "strength_reason": "Newsweek is an established mainstream news outlet"
+   },
+   {
+    "id": "E8",
+    "claim_id": "C2",
+    "title": "Fact Check: Are Bananas a Type of Berry? - Newsweek",
+    "url": "http://www.newsweek.com/are-bananas-type-berry-fact-check-why-considered-1621006",
+    "quote": "According to an article published by Canada's McGill University, bananas are indeed berries from a scientific, botanical point of view.",
+    "context": "According to an article published by Canada's McGill University, bananas are indeed berries from a scientific, botanical point of view.",
+    "strength": "medium",
+    "strength_reason": "Newsweek is an established mainstream news outlet"
+   },
+   {
+    "id": "E9",
+    "claim_id": "C2",
+    "title": "The Berry Confusion: Bananas Are Technically Berries and Strawberries Aren't",
+    "url": "https://veluzian.com/the-berry-confusion",
+    "quote": "1. Bananas are berries. In botanical terms, a berry is a fruit produced from the ovary of a single flower with seeds embedded in the flesh. Bananas fit this definition. They develop from a flower with a single ovary and have their seeds encased in the flesh. Thus, scientifically speaking, bananas are classified as berries.((",
+    "context": "1. Bananas are berries. In botanical terms, a berry is a fruit produced from the ovary of a single flower with seeds embedded in the flesh. Bananas fit this definition. They develop from a flower with a single ovary and have their seeds encased in the flesh. Thus, scientifically speaking, bananas are classified as berries.((",
+    "strength": "weak",
+    "strength_reason": "Veluzian.com appears to be a personal blog with no recognized authority"
+   },
+   {
+    "id": "E10",
+    "claim_id": "C2",
+    "title": "Are Bananas Berries? — Myth vs Fact",
+    "url": "https://bingweeklyquiz.net/trivia-explained/are-bananas-berries-myth-vs-fact",
+    "quote": "Peeling back the layers—literally—gives better insight. Bananas have three distinct parts: the skin, the flesh, and the tiny seeds inside (though commercial bananas rarely develop mature seeds due to cultivation). This tripartite structure fits the botanical berry definition exactly.",
+    "context": "Peeling back the layers—literally—gives better insight. Bananas have three distinct parts: the skin, the flesh, and the tiny seeds inside (though commercial bananas rarely develop mature seeds due to cultivation). This tripartite structure fits the botanical berry definition exactly.",
+    "strength": "weak",
+    "strength_reason": "Bingweeklyquiz.net is a trivia/quiz site lacking scholarly credibility"
+   },
+   {
+    "id": "E11",
+    "claim_id": "C2",
+    "title": "Why are bananas classified as berries while strawberries are not? | Britannica",
+    "url": "https://www.britannica.com/science/Why-are-bananas-classified-as-berries-while-strawberries-are-not",
+    "quote": "Bananas are true berries: A berry is defined as a simple, fleshy fruit derived from a single ovary of an individual flower. Because a banana develops from a single ovary and its pericarp (the fruit wall) becomes fleshy, it meets the botanical criteria for a berry.21",
+    "context": "Bananas are true berries: A berry is defined as a simple, fleshy fruit derived from a single ovary of an individual flower. Because a banana develops from a single ovary and its pericarp (the fruit wall) becomes fleshy, it meets the botanical criteria for a berry.21",
+    "strength": "strong",
+    "strength_reason": "Britannica is a well‑established reference work"
+   }
+  ]
+ },
+ {
+  "claim": {
+   "id": "C3",
+   "text": "गर्म पानी पीने से गले में मौजूद वायरस मर जाते हैं।"
+  },
+  "evidence": [
+   {
+    "id": "E12",
+    "claim_id": "C3",
+    "title": "News: That ‘Miracle Cure’ You Saw on... (The New York Times) - Behind the headlines - NLM",
+    "url": "https://www.ncbi.nlm.nih.gov/search/research-news/8956",
+    "quote": "Gargling warm salty water, taking vitamins or heating your nasal passages won’t eliminate the virus or keep it from reaching your lungs.",
+    "context": "vigation Search NCBI News: That ‘Miracle Cure’ You Saw on... (The New York Times) - Behind the headlines In the news Media coverage of health and science topics The New York Times March 18, 2020 That ‘Miracle Cure’ You Saw on Facebook? It Won’t Stop the Coronavirus (Published 2020) by Jacey Fortin Gargling warm salty water, taking vitamins or heating your nasal passages won’t eliminate the virus or keep it from reaching your lungs. Read more at The New York Times Behind the headlines Research findings and data from the National Library of Medicine PubMed articles Proc Natl Acad Sci U S A JAN. 5, 2015 Temperature-dependent innate defense against the common cold virus limits viral replication at warm temperature in mouse airway",
+    "strength": "strong",
+    "strength_reason": "NCBI is a U.S. government research institute and major biomedical database."
+   },
+   {
+    "id": "E13",
+    "claim_id": "C3",
+    "title": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake - Vishvas News",
+    "url": "https://www.vishvasnews.com/english/health/fact-check-post-claiming-gargling-with-warm-salt-water-can-save-from-coronavirus-is-fake",
+    "quote": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake",
+    "context": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake Post claiming gargling with warm salt water can save from coronavirus is fake as per health organizations and experts. By: Urvashi Kapoor Published: Mar 20, 2020 at 07:55 PM Updated: Jun 1, 2020 at 03:09 PM A viral post on social media claims that coronavirus remains in the throat for four days be",
+    "strength": "weak",
+    "strength_reason": "Vishvas News is a lesser‑known site without established reputation."
+   },
+   {
+    "id": "E14",
+    "claim_id": "C3",
+    "title": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake - Vishvas News",
+    "url": "https://www.vishvasnews.com/english/health/fact-check-post-claiming-gargling-with-warm-salt-water-can-save-from-coronavirus-is-fake",
+    "quote": "A viral post on social media claims that coronavirus remains in the throat for four days before it reaches the lungs. It further states that if the infected person drinks a lot of water and gargles with warm water & salt or vinegar it eliminates the virus. Vishvas News investigated and found reports that refuted the viral claim. As per health experts, you can soothe a sore throat by gargling with warm water, but it isn’t a cure of coronavirus.",
+    "context": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake Post claiming gargling with warm salt water can save from coronavirus is fake as per health organizations and experts. By: Urvashi Kapoor Published: Mar 20, 2020 at 07:55 PM Updated: Jun 1, 2020 at 03:09 PM A viral post on social media claims that coronavirus remains in the throat for four days before it reaches the lungs. It further states that if the infected person drinks a lot of water and gargles with warm water & salt or vinegar it eliminates the virus. Vishvas News investigated and found reports that refuted the viral claim. As per health experts, you can soothe a sore throat by gargling with warm water, but it isn’t a cure of coronavirus. Claim A viral post shared on Facebook by a page named दादी माँ के घरेलु नुस्खे reads: “Coronavirus remains in the throat for four days before it reaches the lungs it and at this time the person begins to cough and have throat pains. If he drinks water a lot and gargling with warm water & salt or",
+    "strength": "weak",
+    "strength_reason": "Vishvas News is a lesser‑known site without established reputation."
+   },
+   {
+    "id": "E15",
+    "claim_id": "C3",
+    "title": "Sore Throat Relief: Clinical Evidence Shows Hydration Matters More Than Water Temperature - Health Chosun",
+    "url": "https://health.chosun.com/english/site/data/html_dir/2026/10/29/2026102901441.html",
+    "quote": "Warm water may help relieve cold symptoms, including a sore throat. A study published in the international journal 'Rhinology' compared the effects of drinking warm water and room-temperature water in 30 adults with cold or flu symptoms. The group that drank warm water experienced relief from various symptoms, including sore throat, runny nose, cough, sneezing, chills and fatigue.",
+    "context": "A sore throat can cause a scratchy feeling or pain whenever you swallow. When the throat feels uncomfortable, people often drink warm water or tea to soothe the pain because warm water is thought to help calm the throat. Warm water may help relieve cold symptoms, including a sore throat. A study published in the international journal 'Rhinology' compared the effects of drinking warm water and room-temperature water in 30 adults with cold or flu symptoms. The group that drank warm water experienced relief from various symptoms, including sore throat, runny nose, cough, sneezing, chills and fatigue. The group that drank room-temperature water experienced relief from runny nose, cough and sneezing. In the study, the average temperature of the warm water was 73.7 degrees, while the room-temperature water was 21.8 degrees. What about cold water? Although it is easy to assume that cold water irrit",
+    "strength": "medium",
+    "strength_reason": "Health Chosun is a subdomain of the established Korean newspaper Chosun."
+   },
+   {
+    "id": "E16",
+    "claim_id": "C3",
+    "title": "Gargling with salt water can ease a sore throat, but it won’t kill the coronavirus – PolitiFact",
+    "url": "https://politifact.com/factchecks/2020/mar/16/viral-image/gargling-salt-water-can-ease-sore-throat-it-wont-k",
+    "quote": "One myth making the rounds on social media is that if coronavirus gets in your mouth, you should drink lots of water to get it into your stomach, where acids will kill it. Health officials and media outlets debunked that one, and we rated it False.",
+    "context": "sore throat, but it won’t kill the coronavirus If your time is short Neither drinking a lot of water, nor gargling with warm water and salt or vinegar, has been identified as working against the coronavirus. There is no remedy yet to prevent or treat the disease. See the sources for this fact-check One myth making the rounds on social media is that if coronavirus gets in your mouth, you should drink lots of water to get it into your stomach, where acids will kill it. Health officials and media outlets debunked that one, and we rated it False. Now comes a supposed remedy that’s a bit more complex: Drinking lots of water and gargling. That’s the recommendation from a viral image of a mannequin-like head and neck with these words: “Corona virus before it reaches the lungs it remains in the throat for four days and at this time the person b",
+    "strength": "strong",
+    "strength_reason": "PolitiFact is a well‑known, reputable fact‑checking organization."
+   },
+   {
+    "id": "E17",
+    "claim_id": "C3",
+    "title": "Gargling with salt water can ease a sore throat, but it won’t kill the coronavirus – PolitiFact",
+    "url": "https://politifact.com/factchecks/2020/mar/16/viral-image/gargling-salt-water-can-ease-sore-throat-it-wont-k",
+    "quote": "World Health Organization, Coronavirus disease (COVID-19) advice for the public: Myth busters,\" accessed March 15, 2020",
+    "context": "\"Interim Clinical Guidance for Management of Patients with Confirmed Coronavirus Disease (COVID-19),\" March 7, 2020 Snopes, \"Will Gargling with Salt Water or Vinegar ‘Eliminate’ the COVID-19 Coronavirus?\" March 14, 2020 Rappler, \"False: Gargling salt water ‘eliminates’ coronavirus,\" March 14, 2020 World Health Organization, Coronavirus disease (COVID-19) advice for the public: Myth busters,\" accessed March 15, 2020 AFP FactCheck, \"These 14 claims on COVID-19 are viral, but misleading,\" March 12, 2020",
+    "strength": "strong",
+    "strength_reason": "PolitiFact is a well‑known, reputable fact‑checking organization."
+   }
+  ]
+ },
+ {
+  "claim": {
+   "id": "C5",
+   "text": "The Great Wall of China is visible from the Moon."
+  },
+  "evidence": [
+   {
+    "id": "E18",
+    "claim_id": "C5",
+    "title": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+    "url": "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+    "quote": "We also have direct human reports to back this up. Apollo astronauts who viewed Earth from the Moon consistently reported seeing a sphere of clouds, oceans, deserts, and continents, but no discrete human-built structures. Apollo 12 Lunar Module Pilot Alan Bean stated plainly that no man-made object is visible at that scale. Yang Liwei, China’s first astronaut, explicitly said he did not see the Great Wall during his 14 orbits of Earth in 2003.",
+    "context": "We also have direct human reports to back this up. Apollo astronauts who viewed Earth from the Moon consistently reported seeing a sphere of clouds, oceans, deserts, and continents, but no discrete human-built structures. Apollo 12 Lunar Module Pilot Alan Bean stated plainly that no man-made object is visible at that scale. Yang Liwei, China’s first astronaut, explicitly said he did not see the Great Wall during his 14 orbits of Earth in 2003.",
+    "strength": "weak",
+    "strength_reason": "Factfizz.com is a private fact‑checking blog, not a recognized authority."
+   },
+   {
+    "id": "E19",
+    "claim_id": "C5",
+    "title": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+    "url": "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+    "quote": "In short, the century-old claim that the Great Wall is visible from the Moon is false, conclusively refuted by physics and astronaut testimony, including Apollo-era observations. The more nuanced statement is that parts of the Great Wall can be seen from low Earth orbit, but only with magnification and under favorable conditions, and even then the sighting is difficult and not reliably discernible to the naked eye.",
+    "context": "In short, the century-old claim that the Great Wall is visible from the Moon is false, conclusively refuted by physics and astronaut testimony, including Apollo-era observations. The more nuanced statement is that parts of the Great Wall can be seen from low Earth orbit, but only with magnification and under favorable conditions, and even then the sighting is difficult and not reliably discernible to the naked eye.",
+    "strength": "weak",
+    "strength_reason": "Factfizz.com is a private fact‑checking blog, not a recognized authority."
+   },
+   {
+    "id": "E20",
+    "claim_id": "C5",
+    "title": "FALSE: The Great Wall of China is visible from the Moon with the naked eye. | FactPage",
+    "url": "https://factpage.ai/v/the-great-wall-of-china-1pt6l",
+    "quote": "\"The Great Wall of China is visible from the Moon with the naked eye.\" The claim conflicts with basic visual resolution and with NASA’s public explanations. The Great Wall is very long, but it is far too narrow and low-contrast to be seen from the Moon by the naked eye. FactPage marked it FALSE with distortion risk 95%. Source trail: factpage.ai/v/the-great-wall-of-china-1pt6l",
+    "context": "\"The Great Wall of China is visible from the Moon with the naked eye.\" The claim conflicts with basic visual resolution and with NASA’s public explanations. The Great Wall is very long, but it is far too narrow and low-contrast to be seen from the Moon by the naked eye. FactPage marked it FALSE with distortion risk 95%. Source trail: factpage.ai/v/the-great-wall-of-china-1pt6l",
+    "strength": "weak",
+    "strength_reason": "FactPage.ai is a niche AI‑driven fact‑check site, not an established organization."
+   },
+   {
+    "id": "E21",
+    "claim_id": "C5",
+    "title": "Great Wall of China",
+    "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/g/Great_Wall_of_China.htm",
+    "quote": "In fact, the Great Wall is only a few meters wide - similar in size to highways and airport runways - and is about the same colour as the soil surrounding it. It cannot be seen by the unaided eye from the distance of the moon, much less from Mars.",
+    "context": "In fact, the Great Wall is only a few meters wide - similar in size to highways and airport runways - and is about the same colour as the soil surrounding it. It cannot be seen by the unaided eye from the distance of the moon, much less from Mars.",
+    "strength": "weak",
+    "strength_reason": "dlab.epfl.ch is a university sub‑domain likely a lab wiki, not a peer‑reviewed source."
+   },
+   {
+    "id": "E22",
+    "claim_id": "C5",
+    "title": "Great Wall of China",
+    "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/g/Great_Wall_of_China.htm",
+    "quote": "If the Great Wall were visible from the moon, it would be easy to see from near-Earth orbit, but from near-Earth orbit it is barely visible, and only under nearly perfect conditions; it is no more conspicuous than many other manmade objects.",
+    "context": "If the Great Wall were visible from the moon, it would be easy to see from near-Earth orbit, but from near-Earth orbit it is barely visible, and only under nearly perfect conditions; it is no more conspicuous than many other manmade objects.",
+    "strength": "weak",
+    "strength_reason": "dlab.epfl.ch is a university sub‑domain likely a lab wiki, not a peer‑reviewed source."
+   },
+   {
+    "id": "E23",
+    "claim_id": "C5",
+    "title": "The Great Wall of China is not actually visible from space with the naked eye — astronauts from Apollo to the ISS have c",
+    "url": "https://spacedaily.com/d-the-great-wall-of-china-is-not-actually-visible-from-space-with-the-naked-eye-astronauts-from-apollo-to-the-iss-have-confirmed-it-and-the-popular-myth-that-it-is-predates-space-tra",
+    "quote": "The result has produced a small but durable embarrassment for the popular fact that “the Great Wall of China is the only human-made object visible from space.” The claim is one of the most widely-repeated pieces of geographical trivia in modern circulation, taught in textbooks, repeated in documentaries, and frequently invoked in casual conversation. It is wrong on at least three counts. The wall is not visible.",
+    "context": "The result has produced a small but durable embarrassment for the popular fact that “the Great Wall of China is the only human-made object visible from space.” The claim is one of the most widely-repeated pieces of geographical trivia in modern circulation, taught in textbooks, repeated in documentaries, and frequently invoked in casual conversation. It is wrong on at least three counts. The wall is not visible.",
+    "strength": "weak",
+    "strength_reason": "SpaceDaily.com is a small niche news site, not a major news organization."
+   },
+   {
+    "id": "E24",
+    "claim_id": "C5",
+    "title": "The Great Wall of China is not actually visible from space with the naked eye — astronauts from Apollo to the ISS have c",
+    "url": "https://spacedaily.com/d-the-great-wall-of-china-is-not-actually-visible-from-space-with-the-naked-eye-astronauts-from-apollo-to-the-iss-have-confirmed-it-and-the-popular-myth-that-it-is-predates-space-tra",
+    "quote": "The Apollo astronauts addressed an even stronger version of the claim. The original popular framing held that the Great Wall was visible from the Moon, a claim several Apollo crews had the opportunity to test directly. Alan Bean of Apollo 12 famously said: “The only thing you can see from the Moon is a beautiful sphere, mostly white, some blue and patches of yellow, and every once in a while some green vegetation.",
+    "context": "The Apollo astronauts addressed an even stronger version of the claim. The original popular framing held that the Great Wall was visible from the Moon, a claim several Apollo crews had the opportunity to test directly. Alan Bean of Apollo 12 famously said: “The only thing you can see from the Moon is a beautiful sphere, mostly white, some blue and patches of yellow, and every once in a while some green vegetation.",
+    "strength": "weak",
+    "strength_reason": "SpaceDaily.com is a small niche news site, not a major news organization."
+   },
+   {
+    "id": "E25",
+    "claim_id": "C5",
+    "title": "Is the Great Wall of China visible from the moon?",
+    "url": "https://www.quora.com/Is-the-Great-Wall-of-China-visible-from-the-moon",
+    "quote": "Short answer: No. The Great Wall of China is not visible from the Moon with the unaided human eye.",
+    "context": "Short answer: No. The Great Wall of China is not visible from the Moon with the unaided human eye.",
+    "strength": "weak",
+    "strength_reason": "Anyone can post on this site."
+   }
+  ]
+ }
+]
