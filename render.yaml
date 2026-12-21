@@ -4,6 +4,7 @@ services:
     name: misinformation-hunter-api
     runtime: python
     plan: free
+    region: singapore  # next to the database
     buildCommand: pip install -r requirements-deploy.txt
     # One worker only: running checks are kept in its memory.
     startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT --workers 1 --no-server-header --no-access-log
