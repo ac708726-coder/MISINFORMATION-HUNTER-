@@ -1,0 +1,5 @@
+# Everything for working on this PC. The website's own needs are in requirements-deploy.txt.
+-r requirements-deploy.txt
+trafilatura>=2.0,<3
+ipykernel>=6.29
+pytest>=8
