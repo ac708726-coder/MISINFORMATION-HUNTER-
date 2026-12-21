@@ -1,0 +1,117 @@
+{
+ "submitted_text": "गर्म पानी पीने से गले में मौजूद वायरस मर जाते हैं।",
+ "claims": [
+  {
+   "id": "C3",
+   "text": "गर्म पानी पीने से गले में मौजूद वायरस मर जाते हैं।"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E12",
+   "claim_id": "C3",
+   "title": "News: That ‘Miracle Cure’ You Saw on... (The New York Times) - Behind the headlines - NLM",
+   "url": "https://www.ncbi.nlm.nih.gov/search/research-news/8956",
+   "quote": "Gargling warm salty water, taking vitamins or heating your nasal passages won’t eliminate the virus or keep it from reaching your lungs.",
+   "context": "vigation Search NCBI News: That ‘Miracle Cure’ You Saw on... (The New York Times) - Behind the headlines In the news Media coverage of health and science topics The New York Times March 18, 2020 That ‘Miracle Cure’ You Saw on Facebook? It Won’t Stop the Coronavirus (Published 2020) by Jacey Fortin Gargling warm salty water, taking vitamins or heating your nasal passages won’t eliminate the virus or keep it from reaching your lungs. Read more at The New York Times Behind the headlines Research findings and data from the National Library of Medicine PubMed articles Proc Natl Acad Sci U S A JAN. 5, 2015 Temperature-dependent innate defense against the common cold virus limits viral replication at warm temperature in mouse airway",
+   "strength": "strong",
+   "strength_reason": "NCBI is a U.S. government research institute and major biomedical database."
+  },
+  {
+   "id": "E13",
+   "claim_id": "C3",
+   "title": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake - Vishvas News",
+   "url": "https://www.vishvasnews.com/english/health/fact-check-post-claiming-gargling-with-warm-salt-water-can-save-from-coronavirus-is-fake",
+   "quote": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake",
+   "context": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake Post claiming gargling with warm salt water can save from coronavirus is fake as per health organizations and experts. By: Urvashi Kapoor Published: Mar 20, 2020 at 07:55 PM Updated: Jun 1, 2020 at 03:09 PM A viral post on social media claims that coronavirus remains in the throat for four days be",
+   "strength": "weak",
+   "strength_reason": "Vishvas News is a lesser‑known site without established reputation."
+  },
+  {
+   "id": "E14",
+   "claim_id": "C3",
+   "title": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake - Vishvas News",
+   "url": "https://www.vishvasnews.com/english/health/fact-check-post-claiming-gargling-with-warm-salt-water-can-save-from-coronavirus-is-fake",
+   "quote": "A viral post on social media claims that coronavirus remains in the throat for four days before it reaches the lungs. It further states that if the infected person drinks a lot of water and gargles with warm water & salt or vinegar it eliminates the virus. Vishvas News investigated and found reports that refuted the viral claim. As per health experts, you can soothe a sore throat by gargling with warm water, but it isn’t a cure of coronavirus.",
+   "context": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake Post claiming gargling with warm salt water can save from coronavirus is fake as per health organizations and experts. By: Urvashi Kapoor Published: Mar 20, 2020 at 07:55 PM Updated: Jun 1, 2020 at 03:09 PM A viral post on social media claims that coronavirus remains in the throat for four days before it reaches the lungs. It further states that if the infected person drinks a lot of water and gargles with warm water & salt or vinegar it eliminates the virus. Vishvas News investigated and found reports that refuted the viral claim. As per health experts, you can soothe a sore throat by gargling with warm water, but it isn’t a cure of coronavirus. Claim A viral post shared on Facebook by a page named दादी माँ के घरेलु नुस्खे reads: “Coronavirus remains in the throat for four days before it reaches the lungs it and at this time the person begins to cough and have throat pains. If he drinks water a lot and gargling with warm water & salt or",
+   "strength": "weak",
+   "strength_reason": "Vishvas News is a lesser‑known site without established reputation."
+  },
+  {
+   "id": "E15",
+   "claim_id": "C3",
+   "title": "Sore Throat Relief: Clinical Evidence Shows Hydration Matters More Than Water Temperature - Health Chosun",
+   "url": "https://health.chosun.com/english/site/data/html_dir/2026/10/29/2026102901441.html",
+   "quote": "Warm water may help relieve cold symptoms, including a sore throat. A study published in the international journal 'Rhinology' compared the effects of drinking warm water and room-temperature water in 30 adults with cold or flu symptoms. The group that drank warm water experienced relief from various symptoms, including sore throat, runny nose, cough, sneezing, chills and fatigue.",
+   "context": "A sore throat can cause a scratchy feeling or pain whenever you swallow. When the throat feels uncomfortable, people often drink warm water or tea to soothe the pain because warm water is thought to help calm the throat. Warm water may help relieve cold symptoms, including a sore throat. A study published in the international journal 'Rhinology' compared the effects of drinking warm water and room-temperature water in 30 adults with cold or flu symptoms. The group that drank warm water experienced relief from various symptoms, including sore throat, runny nose, cough, sneezing, chills and fatigue. The group that drank room-temperature water experienced relief from runny nose, cough and sneezing. In the study, the average temperature of the warm water was 73.7 degrees, while the room-temperature water was 21.8 degrees. What about cold water? Although it is easy to assume that cold water irrit",
+   "strength": "medium",
+   "strength_reason": "Health Chosun is a subdomain of the established Korean newspaper Chosun."
+  },
+  {
+   "id": "E16",
+   "claim_id": "C3",
+   "title": "Gargling with salt water can ease a sore throat, but it won’t kill the coronavirus – PolitiFact",
+   "url": "https://politifact.com/factchecks/2020/mar/16/viral-image/gargling-salt-water-can-ease-sore-throat-it-wont-k",
+   "quote": "One myth making the rounds on social media is that if coronavirus gets in your mouth, you should drink lots of water to get it into your stomach, where acids will kill it. Health officials and media outlets debunked that one, and we rated it False.",
+   "context": "sore throat, but it won’t kill the coronavirus If your time is short Neither drinking a lot of water, nor gargling with warm water and salt or vinegar, has been identified as working against the coronavirus. There is no remedy yet to prevent or treat the disease. See the sources for this fact-check One myth making the rounds on social media is that if coronavirus gets in your mouth, you should drink lots of water to get it into your stomach, where acids will kill it. Health officials and media outlets debunked that one, and we rated it False. Now comes a supposed remedy that’s a bit more complex: Drinking lots of water and gargling. That’s the recommendation from a viral image of a mannequin-like head and neck with these words: “Corona virus before it reaches the lungs it remains in the throat for four days and at this time the person b",
+   "strength": "strong",
+   "strength_reason": "PolitiFact is a well‑known, reputable fact‑checking organization."
+  },
+  {
+   "id": "E17",
+   "claim_id": "C3",
+   "title": "Gargling with salt water can ease a sore throat, but it won’t kill the coronavirus – PolitiFact",
+   "url": "https://politifact.com/factchecks/2020/mar/16/viral-image/gargling-salt-water-can-ease-sore-throat-it-wont-k",
+   "quote": "World Health Organization, Coronavirus disease (COVID-19) advice for the public: Myth busters,\" accessed March 15, 2020",
+   "context": "\"Interim Clinical Guidance for Management of Patients with Confirmed Coronavirus Disease (COVID-19),\" March 7, 2020 Snopes, \"Will Gargling with Salt Water or Vinegar ‘Eliminate’ the COVID-19 Coronavirus?\" March 14, 2020 Rappler, \"False: Gargling salt water ‘eliminates’ coronavirus,\" March 14, 2020 World Health Organization, Coronavirus disease (COVID-19) advice for the public: Myth busters,\" accessed March 15, 2020 AFP FactCheck, \"These 14 claims on COVID-19 are viral, but misleading,\" March 12, 2020",
+   "strength": "strong",
+   "strength_reason": "PolitiFact is a well‑known, reputable fact‑checking organization."
+  }
+ ],
+ "arguments": [
+  {
+   "claim_id": "C3",
+   "side": "prosecutor",
+   "text": "Warm water does not eliminate the virus in the throat.",
+   "quoted": "Gargling warm salty water, taking vitamins or heating your nasal passages won’t eliminate the virus",
+   "cites": [
+    "E12"
+   ]
+  },
+  {
+   "claim_id": "C3",
+   "side": "prosecutor",
+   "text": "Drinking water, warm or otherwise, has not been shown to work against the coronavirus.",
+   "quoted": "Neither drinking a lot of water, nor gargling with warm water and salt or vinegar, has been identified as working against the coronavirus.",
+   "cites": [
+    "E16"
+   ]
+  },
+  {
+   "claim_id": "C3",
+   "side": "prosecutor",
+   "text": "Claims that gargling warm salt water can prevent coronavirus are false.",
+   "quoted": "Fact Check: Post claiming gargling with warm salt water can save from coronavirus is fake",
+   "cites": [
+    "E13"
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "claim_id": "C3",
+   "verdict": "false",
+   "reason": "विश्वसनीय स्रोतों के अनुसार, गर्म पानी या नमक वाले पानी से गर्रगिंग करने से गले में मौजूद कोरोना वायरस को मारा नहीं जाता है। इसलिए यह दावा कि गर्म पानी पीने से गले में वायरस मर जाते हैं, गलत है।",
+   "cites": [
+    "E12",
+    "E13",
+    "E16"
+   ],
+   "missing": null
+  }
+ ],
+ "rounds": {
+  "C3": 1
+ },
+ "checked_on": "2026-12-22"
+}
