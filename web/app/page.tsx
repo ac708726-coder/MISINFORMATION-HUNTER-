@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { ClaimForm } from "@/components/claim-form";
 import { LensStage, type Example } from "@/components/hero";
 import { Headlines } from "@/components/summary";
@@ -17,19 +18,25 @@ async function example(id: string): Promise<Example | null> {
   return { text: claim.text, verdict: ruling.verdict, quotes };
 }
 
-export default async function Home() {
-  const samples = (await listChecks())?.filter((c) => c.sample) ?? [];
-  const underLens = samples.length ? await example(samples[0].id) : null;
+export default function Home() {
   return (
     <>
       <ClaimForm />
-      {samples.length > 0 && (
-        <section aria-labelledby="samples">
-          <h2 id="samples" className="wrap pt-6 text-xl font-bold">Sample checks</h2>
-          {underLens && <LensStage example={underLens} />}
-          <Headlines items={samples} />
-        </section>
-      )}
+      {/* The free checking service can take a minute to wake, so the claim box doesn't wait for it. */}
+      <Suspense><Samples /></Suspense>
     </>
+  );
+}
+
+async function Samples() {
+  const samples = (await listChecks())?.filter((c) => c.sample) ?? [];
+  if (!samples.length) return null;
+  const underLens = await example(samples[0].id);
+  return (
+    <section aria-labelledby="samples">
+      <h2 id="samples" className="wrap pt-6 text-xl font-bold">Sample checks</h2>
+      {underLens && <LensStage example={underLens} />}
+      <Headlines items={samples} />
+    </section>
   );
 }

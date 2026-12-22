@@ -17,7 +17,7 @@ export default async function Page({ params }: Props) {
     return (
       <div className="wrap pt-14">
         <h1 className="press max-w-[14ch] text-[clamp(3.5rem,9vw,8rem)]">We can’t open this check right now</h1>
-        <p className="mt-6 max-w-[60ch] text-lg">The checking service isn’t running. Start it, then reload this page.</p>
+        <p className="mt-6 max-w-[60ch] text-lg">The checking service may be waking up. Reload this page in a minute.</p>
       </div>
     );
   return <Investigation initial={check} />;
